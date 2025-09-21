@@ -1,8 +1,6 @@
 <script setup>
 </script>
-
 <template>
-  sss
   <router-view />
 </template>
 
