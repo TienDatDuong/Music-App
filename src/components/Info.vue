@@ -31,7 +31,14 @@
         <div>
           <h2 class="text-2xl font-bold text-white mb-4"> Tác Giả</h2>
           <div class="text-gray-300 space-y-3">
-            <p><strong class="text-white">Tên:</strong> Math Game Developer</p>
+            <p><strong class="text-white">Tên: Nhóm IT18.N9</strong> </p>
+            <ul class="list-disc list-inside ml-4 space-y-1">
+              <li>Dương Tiến Đạt</li>
+              <li>Vũ Thị Liễu</li>
+              <li>Nguyễn Duy Biên</li>
+              <li>Bùi Long Cường</li>
+              <li>Hà Thị Bích Diệp</li>
+            </ul>
             <p><strong class="text-white">Công nghệ sử dụng:</strong></p>
             <ul class="list-disc list-inside ml-4 space-y-1">
               <li>Vue.js 3</li>
